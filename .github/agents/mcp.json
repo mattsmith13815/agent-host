@@ -1,0 +1,21 @@
+{
+  "mcpServers": {
+    "cloudflare-docs": {
+      "type": "sse",
+      "url": "https://docs.mcp.cloudflare.com/mcp",
+      "tools": ["searchDocs", "getDoc", "listSections"]
+    },
+    "cloudflare-api": {
+      "type": "sse",
+      "url": "https://api.mcp.cloudflare.com/mcp",
+      "tools": [
+        "listZones",
+        "getZone",
+        "listDnsRecords",
+        "updateDnsRecord",
+        "listWorkers",
+        "deployWorker"
+      ]
+    }
+  }
+}
